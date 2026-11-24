@@ -50,7 +50,7 @@ dsh plugin --profile desktop remove dsh-rixin-startup
 5. **返回与恢复**：跨 iframe 消息校验来源窗口、精确 origin 与随机 channel。覆盖层每个 Host 进程、每个标签页只播放一次；独立返回按钮与资源超时释放机制避免界面被持续遮挡。
 6. **音效与性能**：Web Audio 在本机合成机械音效，旁白播放时降低机械声；暂停、跳过、静音和卸载会停止音源。能力清单按数据批次更新，保留已有行和滚动位置。
 
-动效与时间线的维护约定见 [DESIGN.md](docs/rixin/DESIGN.md)。原始 Logo 位于 `docs/assets/rixin-logo.jpg`，Web 工作台副本位于 `web/public/rixin-logo.jpg`。
+动效与时间线的维护约定见 [DESIGN.md](docs/rixin/DESIGN.md)。正式横版组合与独立 Logo 位于 `docs/assets/01player-*.svg`，Web 工作台副本位于 `web/public/assets/`。
 
 ## 开发检查
 

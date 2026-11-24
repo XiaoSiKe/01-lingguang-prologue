@@ -477,9 +477,17 @@ fn font_asset(path: &str) -> Option<(&'static str, &'static [u8])> {
 
 fn image_asset(path: &str) -> Option<(&'static str, &'static [u8])> {
     match path.split('?').next().unwrap_or(path) {
-        "/assets/rixin-logo.jpg" => Some((
-            "image/jpeg",
-            include_bytes!("../../../docs/assets/rixin-logo.jpg"),
+        "/assets/01player-horizontal-white.svg" => Some((
+            "image/svg+xml",
+            include_bytes!("../../../docs/assets/01player-horizontal-white.svg"),
+        )),
+        "/assets/01player-symbol-white.svg" => Some((
+            "image/svg+xml",
+            include_bytes!("../../../docs/assets/01player-symbol-white.svg"),
+        )),
+        "/assets/01player-symbol-black.svg" => Some((
+            "image/svg+xml",
+            include_bytes!("../../../docs/assets/01player-symbol-black.svg"),
         )),
         _ => None,
     }

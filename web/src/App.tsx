@@ -11,7 +11,7 @@ import {
   StopIcon,
 } from "@radix-ui/react-icons";
 import Markdown from "react-markdown";
-import { Emblem } from "./Emblem";
+import { Emblem, PlayerWordmark } from "./Emblem";
 import { Companion } from "./Companion";
 import { SettingsCenter } from "./SettingsCenter";
 import { useUiPreferences, shouldSend } from "./uiPreferences";
@@ -302,10 +302,12 @@ export function App({
       )}
       <aside className="sidebar">
         <a className="brand" href="/" aria-label={isRixin ? "零一玩家工作台首页" : "DSH Harness 首页"}>
-          <Emblem size={isRixin ? 60 : 44} />
-          <span>
-            {isRixin ? "零一" : "DSH"}<span>{isRixin ? "01PLAYER · HARNESS" : "DEEPSEEK HARNESS"}</span>
-          </span>
+          {isRixin ? <PlayerWordmark /> : (
+            <>
+              <Emblem size={44} />
+              <span>DSH<span>DEEPSEEK HARNESS</span></span>
+            </>
+          )}
         </a>
         <div className="sidebar-section-label">WORKSPACE / 01</div>
         <button
@@ -464,7 +466,7 @@ export function App({
                   {isRixin ? "让想法运行。" : "开始运行。"}
                 </h1>
                 <p>
-                  {isRixin ? "从零到一，让技术进步成为每个人的机会！" : "描述目标，交给 Harness。"}
+                  {isRixin ? "让一切，从此刻发生！" : "描述目标，交给 Harness。"}
                   <br />
                   {isRixin ? "写下目标，从一个具体任务开始。" : "会话、工具与工作区在本机协同。"}
                 </p>

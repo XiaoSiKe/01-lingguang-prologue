@@ -47,9 +47,9 @@ test('the real preview serves the complete opening and refuses fabricated APIs o
   }
   const write = await fetch(origin + '/startup-preview.html', { method: 'POST', body: 'no writes' });
   assert.equal(write.status, 405);
-  const head = await fetch(origin + '/assets/rixin-logo.jpg', { method: 'HEAD' });
+  const head = await fetch(origin + '/assets/01player-symbol-white.svg', { method: 'HEAD' });
   assert.equal(head.status, 200);
-  assert.equal(head.headers.get('content-type'), 'image/jpeg');
+  assert.equal(head.headers.get('content-type'), 'image/svg+xml');
   assert.equal(await head.text(), '');
   for (const [requestPath, expected] of [['/assets/%2e%2e%2f%2e%2e%2f.git/config', 404], ['/assets/%ZZ', 400]]) {
     const status = await new Promise((resolve, reject) => {

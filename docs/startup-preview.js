@@ -18,12 +18,12 @@ const motionMedia=matchMedia('(prefers-reduced-motion: reduce)');
 const motionOverride=new URLSearchParams(location.search).get('motion')==='reduce';
 const reducedMotion={get matches(){return motionOverride||motionMedia.matches;},addEventListener:(...args)=>motionMedia.addEventListener(...args)};
 const phases=[
- ['从零到一','ZERO TO ONE / 01PLAYER','从零到一，让技术进步成为每个人的机会！','SYSTEM / STANDBY'],
+ ['从零到一','ZERO TO ONE / 01PLAYER','让一切，从此刻发生！','SYSTEM / STANDBY'],
  ['建立本地连接','LOCAL CONNECTION','连接当前 DSH 工作区。','ACCESS / REQUEST'],
  ['访问身份确认','IDENTITY VERIFICATION','确认身份后，读取本地 skills 与 plugins。','IDENTITY / VERIFY'],
  ['展开能力档案','READING LOCAL CAPABILITIES','直接读取本地 skills 与 plugins。','REQUEST / RECEIVED'],
  ['能力档案就绪','LOCAL LOAD COMPLETE','真实加载结果已返回。','ACCESS / VERIFIED'],
- ['欢迎来到零一玩家','WELCOME TO 01PLAYER','从零到一，让技术进步成为每个人的机会！','DSH / ONLINE']
+ ['欢迎来到零一玩家','WELCOME TO 01PLAYER','让一切，从此刻发生！','DSH / ONLINE']
 ];
 let light=new URLSearchParams(location.search).get('theme')==='light',muted=false,speed=1,width=1,height=1,dpr=1;
 let visualStyle=new URLSearchParams(location.search).get('style')==='laterano'?'laterano':'rhine';

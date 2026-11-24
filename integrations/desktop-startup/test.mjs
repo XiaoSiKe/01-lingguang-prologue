@@ -24,7 +24,7 @@ test('Desktop forwarding requires the official cookie and a per-launch mutation 
       await route.handler(req,res);return res;
     }
     assert.equal((await request('/api/profile',{cookie:''})).status,401);
-    assert.equal((await request('/assets/rixin-logo.jpg',{cookie:''})).status,401);
+    assert.equal((await request('/assets/01player-horizontal-white.svg',{cookie:''})).status,401);
     const profile=await request('/api/profile');assert.equal(profile.status,200);
     assert.equal((await request('/api/profile',{token:'wrong',body:{username:'bad'}})).status,403);
     const saved=await request('/api/profile',{token:profile.body.token,body:{username:'Desktop Test'}});

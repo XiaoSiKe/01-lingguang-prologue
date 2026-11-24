@@ -4,9 +4,13 @@
   'use strict';
   const clamp = x => Math.max(0, Math.min(1, x));
   const ease = x => 1 - Math.pow(1 - clamp(x), 4);
-  const logo = new Image();
-  logo.onload = () => { if (typeof window.dispatchEvent === 'function') window.dispatchEvent(new Event('resize')); };
-  logo.src = 'assets/rixin-logo.jpg';
+  function loadSymbol(color) {
+    const image = new Image();
+    image.onload = () => { if (typeof window.dispatchEvent === 'function') window.dispatchEvent(new Event('resize')); };
+    image.src = `assets/01player-symbol-${color}.svg`;
+    return image;
+  }
+  const symbols = { dark: loadSymbol('white'), light: loadSymbol('black') };
   const labels = ['序章', '本地连接', '身份确认', '能力读取', '结果确认', '从零到一'];
   const palette = light => light
     ? {bg:'#f5f5f5',ink:'#161616',soft:'#595959',line:'#b8b8b8',accent:'#161616',cool:'#777777',ghostA:'#555555',ghostB:'#999999'}
@@ -36,14 +40,13 @@
     });
   }
   function emblem(ctx, x, y, size, alpha = 1, color = '#f2f2f2', assembly = 1) {
-    if (!logo.complete || !logo.naturalWidth) return;
-    const t=ease(assembly);
+    const symbol = color === '#161616' ? symbols.light : symbols.dark;
+    if (!symbol.complete || !symbol.naturalWidth) return;
+    const t = ease(assembly);
     ctx.save();
-    ctx.globalAlpha=clamp(alpha*t);
-    if(color==='#f2f2f2')ctx.globalCompositeOperation='screen';
-    const settledSize=size*(1+(1-t)*.12);
-    // Preserve the original silver artwork. Crop only its empty outer margins.
-    ctx.drawImage(logo,342,365,580,600,x-settledSize/2,y-settledSize*600/580/2,settledSize,settledSize*600/580);
+    ctx.globalAlpha = clamp(alpha * t);
+    const settledSize = size * 1.35 * (1 + (1 - t) * .12);
+    ctx.drawImage(symbol, x - settledSize / 2, y - settledSize / 2, settledSize, settledSize);
     ctx.restore();
   }
   function engravePart(ctx, index, background, strength) {

@@ -6,7 +6,7 @@ import { consumeInitialPlayback } from "./preferences";
 import type { AccessStatus, Bootstrap } from "./types";
 
 vi.mock("./App", () => ({ App: ({ latestProfile }: { latestProfile?: { visual_style?: string } }) => <div data-profile-style={latestProfile?.visual_style}>Private workbench</div> }));
-vi.mock("./Emblem", () => ({ Emblem: () => <span>DSH</span> }));
+vi.mock("./Emblem", () => ({ Emblem: () => <span>DSH</span>, PlayerWordmark: () => <span>01PLAYER</span> }));
 vi.mock("./api", async (original) => ({ ...(await original<typeof import("./api")>()), accessStatus: vi.fn(), bootstrap: vi.fn(), post: vi.fn() }));
 vi.mock("./preferences", () => ({ consumeInitialPlayback: vi.fn() }));
 vi.mock("./launchOverride", () => ({ consumeLaunchPlayback: (fallback: () => boolean) => fallback() }));

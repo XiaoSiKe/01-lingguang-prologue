@@ -1,6 +1,10 @@
 import { emblemGeometry, emblemPaths } from "./emblemGeometry";
 import { useVisualStyle } from "./visualStyle";
 import type { VisualStyle } from "./types";
+export function PlayerWordmark() {
+  return <img className="player-wordmark" src="/assets/01player-horizontal-white.svg" alt="零一玩家｜01PLAYER" />;
+}
+
 export function Emblem({
   size = 42,
   className = "",
@@ -18,7 +22,7 @@ export function Emblem({
       className={`dsh-emblem rixin-emblem ${className}`}
       style={{ width: size, height: size }}
       role="img"
-      aria-label="零一玩家原始徽记"
+      aria-label="零一玩家独立 Logo"
     />
   );
   return (

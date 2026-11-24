@@ -57,7 +57,7 @@ const server = createServer(async (req, res) => {
     if (path === '/workbench' || path === '/workbench/') file = await asset(web, 'index.html');
     else if (path.startsWith('/workbench/')) file = await asset(web, path.slice('/workbench/'.length));
     else if (path.startsWith('/startup-') || path.startsWith('/assets/')) file = await asset(docs, path.slice(1));
-    if (!file && (path.startsWith('/assets/') || path === '/rixin-logo.jpg' || path.startsWith('/pets/'))) file = await asset(web, path.slice(1));
+    if (!file && (path.startsWith('/assets/') || path.startsWith('/pets/'))) file = await asset(web, path.slice(1));
     if (!file) return json(res, 404, { error: path.startsWith('/workbench') ? 'Build the real workbench first: cd web && npm ci && npm run build' : 'Preview asset not found.' });
     res.writeHead(200, { 'Content-Type': file.type, 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' });
     res.end(req.method === 'HEAD' ? undefined : file.content);

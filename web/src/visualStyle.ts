@@ -4,7 +4,7 @@ import { emblemGeometry, emblemPaths } from "./emblemGeometry";
 import type { Profile, VisualStyle } from "./types";
 
 export const visualStyles = [
-  { id: "rhine", label: "零一 · 黑白机械", name: "FROM ZERO TO ONE", description: "原始银灰徽记 · 机械定位 · 深色留白" },
+  { id: "rhine", label: "零一 · 黑白机械", name: "FROM ZERO TO ONE", description: "零一玩家徽记 · 机械定位 · 深色留白" },
   { id: "laterano", label: "拉特兰风 UI", name: "CONCORD", description: "几何推演 · 尖拱徽章 · 珠白与冷蓝" },
 ] as const;
 
@@ -53,8 +53,7 @@ export function useVisualStyleEffects() {
       const paper = style === "laterano" ? "#f7f8fb" : "#0a1013";
       const ink = style === "laterano" ? "#1253e5" : "#edf0eb";
       const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-118 -118 236 236"><path fill="${paper}" d="M-118-118H118V118H-118Z"/><g fill="${ink}" fill-rule="evenodd">${paths.map((path) => `<path d="${path}"/>`).join("")}</g></svg>`;
-      favicon.href = style === "rhine" ? "/rixin-logo.jpg" : `data:image/svg+xml,${encodeURIComponent(svg)}`;
-      favicon.type = style === "rhine" ? "image/jpeg" : "image/svg+xml";
+      favicon.href = style === "rhine" ? "/assets/01player-symbol-white.svg" : `data:image/svg+xml,${encodeURIComponent(svg)}`;
     }
     const meta = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
     if (meta) meta.content = style === "laterano" ? "#f7f8fb" : "#0a0a0a";

@@ -1,5 +1,7 @@
 /* Preserve the Rust profile's `rhine` ID while giving this edition its own identity. */
-.rixin-emblem{display:block;flex-shrink:0;background:#000 url('/rixin-logo.jpg') 50% 54% / 230% auto no-repeat}
+.rixin-emblem{display:block;flex-shrink:0;background:url('/assets/01player-symbol-white.svg') center / contain no-repeat}
+.player-wordmark{display:block;width:196px;max-width:100%;height:auto}
+:root[data-theme="light"] :is(.rixin-emblem,.player-wordmark){filter:invert(1)}
 :root[data-visual-style="rhine"]{font-family:"Helvetica Neue","PingFang SC","Microsoft YaHei",sans-serif;color-scheme:dark;--paper:#0a0a0a;--ink:#f1f1f1;--line:#343434;--muted:#acacac;--surface:#151515;--sidebar:#101010;--soft:#202020;--blue:color-mix(in srgb,var(--ink) 70%,oklch(from var(--rixin-accent,#b8b8b8) l 0 h))!important;--message-font:15px}
 :root[data-visual-style="rhine"][data-theme="light"]{color-scheme:light;--paper:#f7f7f7;--ink:#171717;--line:#cdcdcd;--muted:#626262;--surface:#fff;--sidebar:#ededed;--soft:#e6e6e6}
 :root[data-visual-style="rhine"] ::selection{background:var(--ink);color:var(--paper)}
