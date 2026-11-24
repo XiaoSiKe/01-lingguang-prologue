@@ -27,7 +27,7 @@
     if (u.rxPhase.textContent !== phase) u.rxPhase.textContent = phase;
     const connection = state.connection === 'local' ? '本地连接已建立' : state.connection === 'connecting' ? '正在连接本机服务' : '离线预览 · 未读取本机数据';
     if (u.rxConnection.textContent !== connection) u.rxConnection.textContent = connection;
-    const english = state.phase === 5 ? 'A NEW POSSIBILITY STARTS HERE' : 'ZERO TO ONE / RIXIN AI';
+    const english = state.phase === 5 ? 'A NEW POSSIBILITY STARTS HERE' : 'ZERO TO ONE / 01PLAYER';
     if (u.rxBrandEnglish.textContent !== english) u.rxBrandEnglish.textContent = english;
     [...u.rxSteps.children].forEach((node, i) => {
       const current = String(i === state.phase), past = String(i < state.phase);

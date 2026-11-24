@@ -1,4 +1,4 @@
-> **上游文档归档**：保留基线提交 `71dbb7d07d0ef20eaf708f15aca967d1b02bd8fb` 的使用说明供开发者参考。当前项目入口和社员使用方式见 [README.md](README.md)。
+> **上游文档归档**：保留基线提交 `71dbb7d07d0ef20eaf708f15aca967d1b02bd8fb` 的使用说明供开发者参考。当前项目入口和使用方式见 [README.md](README.md)。
 
 # dsh-rust
 

@@ -84,7 +84,7 @@ server.on('error', async error => {
 server.listen(port, '127.0.0.1', () => {
   const address = server.address();
   const origin = `http://127.0.0.1:${address.port}`;
-  console.log(`零一·棱光序章 · 社员开场动效: ${origin}/`);
+  console.log(`零一·棱光序章 · 零一玩家开场动效: ${origin}/`);
   console.log(`真实工作台构建（需 Rust 服务）: ${origin}/workbench/`);
   console.log('This read-only preview has no runtime API. Ctrl+C closes it.');
   if (args.includes('--open')) open(origin + '/');

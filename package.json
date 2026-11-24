@@ -2,7 +2,7 @@
   "name": "lingguang-prologue",
   "version": "0.1.9",
   "private": true,
-  "description": "零一·棱光序章：零一 AI 日新社专为社员制作的 DSH 开场动效",
+  "description": "零一·棱光序章：零一玩家｜01PLAYER · DSH 开场动效",
   "scripts": {
     "start": "node scripts/preview_rixin.mjs",
     "preview": "node scripts/preview_rixin.mjs",

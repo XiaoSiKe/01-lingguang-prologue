@@ -1,6 +1,6 @@
 # 零一·棱光序章 · DSH 桌面开场
 
-本插件是零一 AI 日新社专为社员制作的 DSH 开场动效，将三角几何与银灰社团徽记接入现有 DeepSeek Harness Desktop。
+本插件是零一玩家制作的 DSH 开场动效，将三角几何与银灰社区徽记接入现有 DeepSeek Harness Desktop。
 使用桌面版自带的插件管理和 `webserver/index-inject` 接口，不修改应用的 app.asar。
 
 当前源码以官方 Desktop `0.2.2-rc.1` 为适配目标。 [官方版本说明](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.2-rc.1)

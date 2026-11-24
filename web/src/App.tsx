@@ -301,10 +301,10 @@ export function App({
         />
       )}
       <aside className="sidebar">
-        <a className="brand" href="/" aria-label={isRixin ? "零一 AI 日新社工作台首页" : "DSH Harness 首页"}>
+        <a className="brand" href="/" aria-label={isRixin ? "零一玩家工作台首页" : "DSH Harness 首页"}>
           <Emblem size={isRixin ? 60 : 44} />
           <span>
-            {isRixin ? "零一" : "DSH"}<span>{isRixin ? "AI 日新社 · HARNESS" : "DEEPSEEK HARNESS"}</span>
+            {isRixin ? "零一" : "DSH"}<span>{isRixin ? "01PLAYER · HARNESS" : "DEEPSEEK HARNESS"}</span>
           </span>
         </a>
         <div className="sidebar-section-label">WORKSPACE / 01</div>
@@ -452,7 +452,7 @@ export function App({
                 <div className="welcome-mark">
                   <Emblem size={144} />
                   <span>
-                    {isRixin ? "零一 AI 日新社" : "ENGINEERING"}
+                    {isRixin ? "零一玩家" : "ENGINEERING"}
                     <br />
                     {isRixin ? "FROM ZERO TO ONE" : "DIVISION / DSH"}
                   </span>

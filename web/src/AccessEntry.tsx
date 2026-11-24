@@ -37,7 +37,7 @@ export function AccessEntry({ status, onUnlocked, connectionError, checking = fa
     <main className="access-entry">
       <span className="access-coordinate">{isRixin ? "零一 / 访问核验" : "DSH / ACCESS CONTROL"}</span>
       <div className="access-entry-frame">
-        <div className="access-entry-brand"><Emblem size={76} /><span>{isRixin ? "零一 AI 日新社" : "DEEPSEEK HARNESS"}<small>{isRixin ? "FROM ZERO TO ONE" : "OPERATOR VERIFICATION"}</small></span></div>
+        <div className="access-entry-brand"><Emblem size={76} /><span>{isRixin ? "零一玩家" : "DEEPSEEK HARNESS"}<small>{isRixin ? "FROM ZERO TO ONE" : "OPERATOR VERIFICATION"}</small></span></div>
         <h1>访问身份确认</h1>
         <div className="access-entry-record">
           <div><span>访问身份</span><strong>{status.profile.username}</strong></div>

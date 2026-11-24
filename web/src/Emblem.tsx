@@ -18,7 +18,7 @@ export function Emblem({
       className={`dsh-emblem rixin-emblem ${className}`}
       style={{ width: size, height: size }}
       role="img"
-      aria-label="零一 AI 日新社原始徽记"
+      aria-label="零一玩家原始徽记"
     />
   );
   return (

@@ -137,7 +137,7 @@ export function HarnessRoot() {
       ) : (
         <div className="initial-connection" role={error ? "alert" : "status"}>
           <Emblem size={164} />
-          <h1>{isRixin ? "零一 AI 日新社" : "DSH Harness"}</h1>
+          <h1>{isRixin ? "零一玩家" : "DSH Harness"}</h1>
           {isRixin && <p className="connection-slogan">从零到一，让技术进步成为每个人的机会！</p>}
           <span className="eyebrow">DSH / LOCAL WORKSPACE</span>
           <p className="connection-detail">{error || "正在连接本机 Harness…"}</p>
